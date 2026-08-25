@@ -208,7 +208,7 @@ npm start
 This project is licensed under the MIT License — see the project repository for details.
 
 https://studenthousing-ten.vercel.app/
-<img width="1917" height="1042" alt="Screenshot 2026-08-25 125145" src="https://github.com/user-attachments/assets/c801ea2c-055a-4b9e-87b6-59bb7c2f08ba" />
+
 
 
 
